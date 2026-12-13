@@ -22,3 +22,7 @@ clean-targets:
 #       +materialized: view
 #     marts:
 #       +materialized: table
+
+models:
+  analytics:
+    +materialized: table

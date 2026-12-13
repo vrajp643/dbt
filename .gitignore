@@ -16,3 +16,6 @@ logs/
 
 # macOS
 .DS_Store
+
+# VSCode
+analytics/.vscode/extensions.json

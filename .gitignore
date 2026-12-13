@@ -19,3 +19,6 @@ logs/
 
 # VSCode
 analytics/.vscode/extensions.json
+
+# dbt generated files
+.user.yml
